@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 web-sys = "0.3.81"
+yew = "0.19.3"
